@@ -1,0 +1,36 @@
+TC ID,Test Case Description,Input Type,Grammar Type,Input Length,Input Data,Expected Output,Quality Metric,Status,Actual Output,Comments
+Pos_Fun_0001,Simple sentence daily language,Daily language,Simple sentence,Short,naan veetukku pogiren,நான் வீட்டுக்கு போகிறேன்,Accuracy validation,Pass,Tamil output captured,Basic conversion test
+Pos_Fun_0002,Question sentence,Daily language,Question,Short,nee enga irukka?,நீ எங்க இருக்க?,Accuracy validation,Pass,Tamil output captured,Question mark handling
+Pos_Fun_0003,Past tense,Daily language,Simple sentence,Short,naan netru amma voda kathaisan,நான் நேற்று அம்மா வோட கதைசன்,Accuracy validation,Pass,Tamil output captured,Past tense verification
+Pos_Fun_0004,Present tense,Daily language,Simple sentence,Short,naanga ippa kadaikku poyikondu irukkirom,நாங்க இப்ப கடைக்கு போய்க்கொண்டு இருக்கிறோம்,Accuracy validation,Pass,Tamil output captured,Present tense verification
+Pos_Fun_0005,Future tense,Daily language,Simple sentence,Short,neenga nalaikku vaanko,நீங்க நாளைக்கு வாங்கோ,Accuracy validation,Pass,Tamil output captured,Future tense verification
+Pos_Fun_0006,Polite language,Formal language,Simple sentence,Long,thayavu seythu ungaludaiya udamaigalai paathukaapaga vaithu irungal,தயவு செய்து உங்களுடைய உடமைகளை பாதுகாப்பாக வைத்து இருங்கள்,Accuracy validation,Pass,Tamil output captured,Politeness level test
+Pos_Fun_0007,Informal language,Informal language,Simple sentence,Short,dei nalaiku enna seiya poray?,டேய் நாளைக்கு என்ன செய்ய போறாய்?,Accuracy validation,Pass,Tamil output captured,Informal address test
+Pos_Fun_0008,Compound sentence,Daily language,Compound sentence,Medium,naangal velaikku ponam aanaal velai nadakkavillai,நாங்கள் வேலைக்கு போனோம் ஆனால் வேலை நடக்கவில்லை,Accuracy validation,Pass,Tamil output captured,Compound structure test
+Pos_Fun_0009,Complex sentence,Daily language,Complex sentence,Medium,vakuppu mudinja appuram veetadai poovam,வகுப்பு முடிஞ்சா அப்புறம் வீடடை போவம்,Accuracy validation,Pass,Tamil output captured,Complex structure test
+Pos_Fun_0010,Command sentence,Daily language,Command,Short,neraththukku saappidunkal,நேரத்துக்கு சாப்பிடுங்கள்,Accuracy validation,Pass,Tamil output captured,Command/imperative test
+Pos_Fun_0011,Negative forms,Daily language,Simple sentence,Short,indaikku asaivam saappida vendaam,இண்டைக்கு அசைவம் சாப்பிட வேண்டாம்,Accuracy validation,Pass,Tamil output captured,Negative forms test
+Pos_Fun_0012,Requests,Daily language,Simple sentence,Short,intha velaiyai seythu tharuveenkala?,இந்த வேலையை செய்து தருவீர்களா?,Accuracy validation,Pass,Tamil output captured,Request handling
+Pos_Fun_0013,Responses,Daily language,Simple sentence,Short,om naan unkalukku uthavi seikiren,ஓம் நான் உங்களுக்கு உதவி செய்கிறேன்,Accuracy validation,Pass,Tamil output captured,Response test
+Pos_Fun_0014,Singular sentence,Daily language,Simple sentence,Medium,maraththil oru kili ninru kaththiyathu,மரத்தில் ஒரு கிளி நின்று கத்தியது,Accuracy validation,Pass,Tamil output captured,Singular form test
+Pos_Fun_0015,Plural sentence,Daily language,Simple sentence,Long,manavargal palar paadasaalaikku sentru kondu irunthanar,மாணவர்கள் பலர் பாடசாலைக்கு சென்று கொண்டு இருந்தனர்,Accuracy validation,Pass,Tamil output captured,Plural form test
+Pos_Fun_0016,Exclamation sentence,Daily language,Exclamation,Short,anththa pookkal romba alaka irukkirathu,அந்த பூக்கள் ரொம்ப அழகா இருக்கிறது,Accuracy validation,Pass,Tamil output captured,Exclamation handling
+Pos_Fun_0017,Negative sentence,Daily language,Simple sentence,Short,naan padikkamaadden,நான் படிக்கமாடடேன்,Accuracy validation,Pass,Tamil output captured,Negative construction test
+Pos_Fun_0018,Complex sentence,Daily language,Complex sentence,Medium,romba mazhi peithathala naan kenuja veedda pokavilai,ரொம்ப மழை பெய்ததால் நான் கேனுஜா வீடடை போகவில்லை,Accuracy validation,Pass,Tamil output captured,Complex structure test
+Pos_Fun_0019,Family terms,Daily language,Simple sentence,Medium,en amma kadaikku poy marakkari vaankivanthar,என் அம்மா கடைக்கு போய் மரக்கறி வாங்கிவந்தார்,Accuracy validation,Pass,Tamil output captured,Family vocabulary test
+Pos_Fun_0020,Work related,Daily language,Simple sentence,Medium,naan velai mudisha appram vanththu paakkiran,நான் வேலை முடிசா அப்பறம் வந்தது பாக்கிறேன்,Accuracy validation,Pass,Tamil output captured,Work vocabulary test
+Pos_Fun_0021,Question,Daily language,Question,Short,neenga veetla irukka maaddinkala?,நீங்க வீட்ல இருக்க மாட்டிங்களா?,Accuracy validation,Pass,Tamil output captured,Question form test
+Pos_Fun_0022,Education context,Academic context,Complex sentence,Long,naalai vakuppil kelvi kekkappadum athanaal naan padikkanum,நாளை வகுப்பில் கேள்வி கேட்கப்படும் அதனால் நான் படிக்கணும்,Accuracy validation,Pass,Tamil output captured,Education vocabulary test
+Pos_Fun_0023,Future tense,Daily language,Simple sentence,Short,kalai vanakam nanbarkale,காலை வணக்கம் நண்பர்களே,Accuracy validation,Pass,Tamil output captured,Greeting test
+Pos_Fun_0024,Medium sentence,Daily language,Complex sentence,Long,netru pakkaththu kovil ther thiruvilaakku poy anga nei vilakku eththi kumpiden.,நேற்று பக்கத்து கோவில் தேர் திருவிழாக்கு போய் அங்க நெய் விளக்கு ஏத்தி கும்பிட்டேன்.,Accuracy validation,Pass,Tamil output captured,Complex sentence test
+Neg_Fun_0001,Joined words without spaces,Edge case,Invalid format,Short,naanveetukkupogiren,Partial or no conversion,Robustness testing,Expected behavior,Original text retained,No space handling
+Neg_Fun_0002,Very long paragraph,Edge case,Complex sentence,Long,naan romba naal kazhichu en friendsa paarthen...,Incomplete conversion,Robustness testing,Expected behavior,Partial English remains,Length limit test
+Neg_Fun_0003,Excessive slang,Edge case,Slang,Short,machaan da dei thala mass gethu,Partial conversion,Robustness testing,Expected behavior,Some English remains,Slang handling
+Neg_Fun_0004,Special characters only,Edge case,Invalid input,Short,@#$%^&*()_+=-{}[]|,No conversion,Robustness testing,Expected behavior,Characters unchanged,Special char handling
+Neg_Fun_0005,Random gibberish,Edge case,Invalid input,Short,xyzqwert asdfzxcv,No conversion,Robustness testing,Expected behavior,Gibberish retained,Invalid input test
+Neg_Fun_0006,Numbers only,Edge case,Invalid input,Short,123456789,No conversion,Robustness testing,Expected behavior,Numbers unchanged,Number-only input
+Neg_Fun_0007,Mixed script confusion,Edge case,Invalid format,Short,naanXveetukkuXpogiren,Partial conversion,Robustness testing,Expected behavior,Mixed case issue,Case sensitivity test
+Neg_Fun_0008,Empty input,Edge case,No input,Empty,(empty string),Empty output,Robustness testing,Expected behavior,Empty result,Empty input handling
+Neg_Fun_0009,Repeated characters,Edge case,Invalid format,Short,naaaaaaan veeeeetukkkku,Imperfect conversion,Robustness testing,Expected behavior,Tamil but odd,Character repetition
+Neg_Fun_0010,Unsupported language mix,Edge case,Mixed language,Medium,naan Hindi Telugu padam paarthen,Partial conversion,Robustness testing,Expected behavior,Partial conversion,Language mix test
+Pos_UI_0001,Real-time conversion updates,UI validation,Simple sentence,Short,naan,Tamil characters appear,Real-time responsiveness,Pass,Tamil output appears,UI responsiveness test
